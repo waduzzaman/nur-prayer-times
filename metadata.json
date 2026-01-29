@@ -1,0 +1,7 @@
+{
+  "name": "Nur Prayer Times",
+  "description": "Comprehensive Salah times in English and Bangla with Adhan, Dua, and Location support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
